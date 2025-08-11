@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Code Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+<header class="header" id="home">
+  <div class="container">
+    <div class="logo">✨ The Code Canvas</div>
+    <button class="hamburger" id="hamburgerBtn"><i class="fas fa-bars"></i></button>
+    <nav class="nav">
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="theme-toggle">
+      <i class="fas fa-sun" id="lightIcon"></i>
+      <i class="fas fa-moon" id="darkIcon"></i>
+      <button id="modeToggle" title="Toggle Theme"></button>
+    </div>
+  </div>
+</header>
+
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search blog posts..." />
+</div>
+
+<main id="articles" class="blog-container">
+  <article class="blog-card" data-title="Getting Started with Web Design" data-full="Start from HTML basics and gradually learn CSS, layout techniques, Flexbox, and media queries. This guide will walk you through building your first responsive site.">
+    <div class="blog-image">
+      <img src="images/images1.jpg" alt="Web Design Basics" />
+    </div>
+    <div class="blog-content">
+      <h2>Getting Started with Web Design</h2>
+      <p>Learn how to create beautiful and responsive websites using HTML and CSS from scratch.</p>
+      <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </article>
+
+  <article class="blog-card" data-title="Top 10 CSS Tricks" data-full="Master layout hacks, animations, pseudo-elements, and tips that will instantly upgrade your CSS skills. These tricks save time and make UI shine.">
+    <div class="blog-image">
+      <img src="images/image2.jpg" alt="CSS Tricks" />
+    </div>
+    <div class="blog-content">
+      <h2>Top 10 CSS Tricks Every Developer Should Know</h2>
+      <p>Improve your front-end skills with these powerful and lesser-known CSS tips.</p>
+      <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </article>
+
+  <article class="blog-card" data-title="Dark Mode Toggle Guide" data-full="Dark mode is a must-have in 2025. Learn how to create a smooth toggle experience using JavaScript and localStorage, with modern UI styles.">
+    <div class="blog-image">
+      <img src="images/image3.jpg" alt="Dark Mode UI" />
+    </div>
+    <div class="blog-content">
+      <h2>How to Build a Dark Mode Toggle in JavaScript</h2>
+      <p>Step-by-step guide to implement dark mode on your website with smooth transitions.</p>
+      <a href="#" class="read-more">Read more <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </article>
+</main> 
+
+<section id="about" class="about-section">
+  <div class="about-content">
+    <h2>About</h2>
+    <p>👋 Welcome to <strong>The Code Canvas</strong> – a blog by <strong>Tanisha</strong> with tutorials, creative UI designs, and front-end magic for 2025 and beyond.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <h2>Contact</h2>
+  <p><i class="fas fa-envelope"></i> <a href="mailto:tanulohana51@gmail.com">tanulohana51@gmail.com</a></p>
+</section>
+
+<footer class="footer">
+  <p>© 2025 The Code Canvas | Designed by Tanisha</p>
+  </div>
+</footer>
+<button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">&times;</button>
+    <h2 id="modalTitle"></h2>
+    <p id="modalContent"></p>
+  </div>
+</div>
+
+</body>
+</html>
